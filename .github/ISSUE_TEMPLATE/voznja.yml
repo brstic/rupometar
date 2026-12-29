@@ -39,7 +39,7 @@ body:
     id: telefon
     attributes:
       label: Telefon, verzija Androida i gde je stajao
-      placeholder: "npr. Moto G60, Android 12, u držaču"
+      placeholder: "npr. Samsung A54, Android 15, u držaču"
   - type: textarea
     id: ostalo
     attributes:
