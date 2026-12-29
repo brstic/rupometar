@@ -16,10 +16,10 @@ Rupometar je Android igra koja meri koliko su nam loši putevi. Pritisneš **Kre
 
 <table>
   <tr>
-    <td align="center"><img src="docs/slike/voznja.gif" alt="Početni ekran: auto vozi noću pored rupa" width="200"></td>
-    <td align="center"><img src="docs/slike/mapa.gif" alt="Mapa sa ulicama obojenim po oceni" width="200"></td>
-    <td align="center"><img src="docs/slike/rupodex.gif" alt="Rupodex: kartice čudovišta" width="200"></td>
-    <td align="center"><img src="docs/slike/rezultat.gif" alt="Rezultat vožnje: zvezdice i ostatak kafe" width="200"></td>
+    <td align="center"><img src="docs/slike/voznja.gif" alt="Početni ekran: auto vozi noću pored rupa" width="170"></td>
+    <td align="center"><img src="docs/slike/mapa.gif" alt="Mapa sa ulicama obojenim po oceni" width="170"></td>
+    <td align="center"><img src="docs/slike/rupodex.gif" alt="Rupodex: kartice čudovišta" width="170"></td>
+    <td align="center"><img src="docs/slike/rezultat.gif" alt="Rezultat vožnje: zvezdice i ostatak kafe" width="170"></td>
   </tr>
   <tr>
     <td align="center"><b>Vozi</b><br>i ne prospi kafu</td>
@@ -54,7 +54,7 @@ Rupometar je Android igra koja meri koliko su nam loši putevi. Pritisneš **Kre
 
 | 0–19 | 20–39 | 40–59 | 60–79 | 80–100 |
 |:---:|:---:|:---:|:---:|:---:|
-| 🟢 Kao staklo | 🍏 Pristojno | 🟡 Truckavo | 🟠 Loše | 🔴 Kao na Mesecu |
+| 🟢 Kao staklo | 🟢 Pristojno | 🟡 Truckavo | 🟠 Loše | 🔴 Kao na Mesecu |
 
 > [!NOTE]
 > Ocena je relativna i služi za poređenje, nije zvanično merenje puta. Pragovi su do sada podešeni na simulatoru i na manje od jednog kilometra pravog puta, pa će se još menjati.
@@ -63,7 +63,7 @@ Rupometar je Android igra koja meri koliko su nam loši putevi. Pritisneš **Kre
 
 Vožnje ostaju na telefonu. Nema naloga, reklama, analitike ni našeg servera. Sa interneta se preuzimaju samo mapa i imena ulica, sa servisa [OpenFreeMap](https://openfreemap.org), koji pri tome vidi IP adresu i okvirno područje. Cela [politika privatnosti](https://brstic.github.io/rupometar/privatnost.html) je na srpskom i engleskom.
 
-## Napravi sam
+## Kako se pravi
 
 Treba ti JDK 17 ili 21 i Android SDK.
 

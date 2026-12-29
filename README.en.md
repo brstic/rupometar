@@ -7,7 +7,7 @@
 Rupometar ("pothole meter") is an Android game that measures how bad the roads are. Press **Kreni** (Start), put the phone away and drive. In the background it feels every pothole and guards a cup of coffee on your dashboard. When you arrive, you see how much is left. The app itself is in Serbian.
 
 <p align="center">
-  <img src="docs/slike/voznja.gif" alt="Home screen" width="200"> <img src="docs/slike/mapa.gif" alt="Map" width="200"> <img src="docs/slike/rupodex.gif" alt="Rupodex, the collection of potholes" width="200"> <img src="docs/slike/rezultat.gif" alt="Result of a ride" width="200">
+  <img src="docs/slike/voznja.gif" alt="Home screen" width="170"> <img src="docs/slike/mapa.gif" alt="Map" width="170"> <img src="docs/slike/rupodex.gif" alt="Rupodex, the collection of potholes" width="170"> <img src="docs/slike/rezultat.gif" alt="Result of a ride" width="170">
 </p>
 
 <sub>The rides in the pictures are simulated, the grades and street names are invented.</sub>
