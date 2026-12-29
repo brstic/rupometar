@@ -1,0 +1,22 @@
+Rupometar meri koliko se vozilo trese i pamti gde. Sve što izmeri ostaje na tvom telefonu. Nema naloga, reklama, analitike ni našeg servera, pa autor aplikacije ne vidi ništa od tvojih podataka.
+
+## Šta se beleži i kada
+Samo od pritiska na Kreni do kraja vožnje, i kad je ekran ugašen: tačna lokacija, brzina, visina i vreme, pokreti telefona (akcelerometar i žiroskop), vazdušni pritisak ako telefon ima taj senzor i trenuci kad se telefon dodirne ili otključa, da bi se to vreme izbacilo iz merenja. Dok merenje traje, u obaveštenjima stoji Rupometar. Van vožnje se lokacija ne beleži. Na mapi se tvoj položaj prikaže samo kad to zatražiš.
+
+Čuvaju se i vozila koja upišeš. Ako vozilo povežeš sa Bluetooth uređajem, pamte se ime i adresa tog uređaja, samo da bi te aplikacija pitala da li da meri kad se poveže.
+
+## Šta izlazi iz telefona
+Mapa i imena ulica se preuzimaju sa servisa OpenFreeMap (openfreemap.org). On pri tome vidi tvoju IP adresu i koji deo mape se traži, dakle okvirno područje koje gledaš ili kojim prolaziš. Ne dobija tačnu putanju, merenja ni vremena vožnji.
+
+Sve ostalo izlazi samo kad ti to uradiš, aplikaciji ili osobi koju izabereš:
+• Kartica vožnje: slika sa rezultatom i oblikom puta, bez 300 m na početku i na kraju.
+• GPX i CSV: cela putanja sa vremenima i brzinama, od početka do kraja vožnje.
+• Sirovi snimak: cela putanja i svi senzori, kao fajl u Preuzimanjima.
+• Moja mapa: ocene deonica i rupe, ime koje upišeš i nasumična oznaka mape. Bez vremena, brzina i vožnji, i bez svega na 300 m od svakog početka i kraja.
+• Prijava rupe: mesto rupe, datumi i jačina udarca.
+
+## Koliko dugo se čuva
+Vožnje se čuvaju dok ih ne obrišeš. Sirovi snimci se čuvaju za poslednjih 30 vožnji i mogu da se isključe. Podaci ne ulaze u rezervnu kopiju na internetu. Kad direktno prebacuješ podatke na svoj novi telefon, prelaze i oni.
+
+## Kako se briše
+Pojedinačna vožnja se briše u njenom meniju. „Obriši sve podatke“ u Podešavanjima briše vožnje, rupe, snimke, vozila, tuđe mape i sačuvane delove mape. Brisanje aplikacije takođe briše sve. Ono što je već nekome poslato ne može da se povuče odavde.

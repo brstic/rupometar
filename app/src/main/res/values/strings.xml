@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Serbian is the default. For English add values-en/strings.xml and let serbian() in App.kt follow the phone. -->
+<resources>
+    <string name="app_name" translatable="false">Rupometar</string>
+
+    <string name="tab_ride">Vožnja</string>
+    <string name="tab_map">Mapa</string>
+    <string name="tab_holes">Rupodex</string>
+    <string name="tab_log">Dnevnik</string>
+    <string name="tab_roads">Putevi</string>
+
+    <plurals name="holes">
+        <item quantity="one">%d rupa</item>
+        <item quantity="few">%d rupe</item>
+        <item quantity="other">%d rupa</item>
+    </plurals>
+    <plurals name="rides">
+        <item quantity="one">%d vožnja</item>
+        <item quantity="few">%d vožnje</item>
+        <item quantity="other">%d vožnji</item>
+    </plurals>
+
+    <!-- Notifications -->
+    <string name="channel_ride">Vožnja u toku</string>
+    <string name="channel_offer">Poziv na vožnju i rezultat</string>
+    <string name="note_ride_title">Brojim rupe</string>
+    <string name="note_ride_waiting">Čekam GPS i prve metre puta</string>
+    <string name="note_ride_text">Kafa %1$d%% • %2$s</string>
+    <string name="note_done_title">Vožnja je gotova</string>
+    <string name="note_offer_title">%s je upaljen. Merimo?</string>
+    <string name="note_offer_text">Dodirni i skloni telefon.</string>
+    <string name="note_open_title">Merenje nije počelo</string>
+    <string name="note_open_text">Otvori Rupometar i pritisni Kreni.</string>
+
+    <!-- Game -->
+    <string name="xp">Još %1$d do nivoa %2$d</string>
+    <string name="xp_max">%d poena</string>
+    <string name="stars">Zvezdice: %d od 3</string>
+    <string name="result_3">Skoro ni kap!</string>
+    <string name="result_2">Dobar deo je stigao</string>
+    <string name="result_1">Ko je prosuo kafu?</string>
+    <string name="level_up">Novi nivo!</string>
+    <string name="worst_of_week">Najgora ulica nedelje</string>
+    <string name="dex_caught">Ulovljeno: %d</string>
+    <string name="unit_km_plain">km</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Koliko rupa ima do posla?</string>
+    <string name="welcome_1">Pritisni Kreni i skloni telefon. Dok voziš, Rupometar oseća svaku rupu i čuva šolju kafe na tabli.</string>
+    <string name="welcome_2">Kad stigneš, vidiš koliko je kafe ostalo, koje su ulice najgore i koje rupe idu u Rupodex.</string>
+    <string name="welcome_3">U vožnji se ništa ne dira. Poeni idu za nove puteve i mirnu vožnju, nikad za brzinu ni za pogođene rupe.</string>
+    <string name="welcome_private">Vožnje ostaju na ovom telefonu. Nema naloga ni servera.</string>
+    <string name="welcome_vehicle">U čemu voziš?</string>
+    <string name="vehicle_name">Ime vozila</string>
+    <string name="continue_">Nastavi</string>
+    <string name="permission_title">Treba mi lokacija</string>
+    <string name="permission_text">Lokacija kaže na kojoj ulici je rupa. Koristi se samo dok traje vožnja koju ti pokreneš, i kad je ekran ugašen. Izaberi „Tačna“ i „Dok se aplikacija koristi“.</string>
+    <string name="permission_allow">Dozvoli lokaciju</string>
+    <string name="permission_settings">Otvori podešavanja</string>
+    <string name="gps_off">GPS je ugašen</string>
+    <string name="gps_on">Uključi GPS</string>
+
+    <!-- Vehicles -->
+    <string name="type_car">Auto</string>
+    <string name="type_motorcycle">Motor</string>
+    <string name="type_bicycle">Bicikl ili trotinet</string>
+    <string name="type_bus">Autobus</string>
+    <string name="vehicles">Vozila</string>
+    <string name="vehicle_add">Dodaj vozilo</string>
+    <string name="vehicle_edit">Izmeni vozilo</string>
+    <string name="vehicle_link">Poveži sa Bluetooth-om vozila</string>
+    <string name="vehicle_linked">Bluetooth: %s</string>
+    <string name="vehicle_link_text">Kad se telefon poveže sa autom, stiže poziv na vožnju. Kad auto ugasiš, vožnja se sama završi.</string>
+    <string name="vehicle_link_none">Nema uparenih uređaja. Prvo upari telefon sa autom u podešavanjima telefona.</string>
+    <string name="vehicle_link_off">Bez povezivanja</string>
+    <string name="vehicle_has_rides">Vozilo ima vožnje, pa ne može da se obriše.</string>
+    <string name="tip_motorcycle">Vibracije motora mogu da oštete kameru telefona. Bolje je da telefon bude u džepu nego na volanu bez prigušenja.</string>
+    <string name="save">Sačuvaj</string>
+    <string name="cancel">Otkaži</string>
+    <string name="delete">Obriši</string>
+    <string name="close">Zatvori</string>
+    <string name="back">Nazad</string>
+
+    <!-- Home -->
+    <string name="start">Kreni</string>
+    <string name="start_hint">Pa skloni telefon. Kafa je sipana.</string>
+    <string name="settings">Podešavanja</string>
+    <string name="level">Nivo %d</string>
+    <string name="missions">Misije ove nedelje</string>
+    <string name="mission_reward">+%d</string>
+    <string name="mission_done">Završeno</string>
+    <string name="week_report">Ova nedelja</string>
+    <string name="week_line">%1$s • %2$s km • %3$s</string>
+    <string name="week_worst">Najgora ulica: %1$s, %2$d od 100</string>
+    <string name="week_none">Još nema vožnji. Prva će otkriti prvu ulicu.</string>
+    <string name="recovered_title">Telefon je prekinuo vožnju</string>
+    <string name="recovered_text">Sačuvano je sve do prekida. Isključi štednju baterije za Rupometar i neće se ponoviti.</string>
+    <string name="battery_open">Podesi bateriju</string>
+    <string name="too_short">Vožnja je bila kraća od 300 m, pa nije sačuvana.</string>
+    <string name="no_room">Telefon nema više mesta. Oslobodi prostor i otvori Rupometar ponovo: sačuvan je deo vožnje pre toga.</string>
+
+    <!-- Live -->
+    <string name="live_waiting">Tražim GPS</string>
+    <string name="live_waiting_text">Pod vedrim nebom to traje do minut. Slobodno kreni.</string>
+    <string name="live_drive">Gledaj put</string>
+    <string name="live_drive_text">Kafu čuvam ja.</string>
+    <string name="live_standing">Skloni telefon</string>
+    <string name="live_standing_text">Merenje radi i sa ugašenim ekranom.</string>
+    <string name="live_handled">Telefon je u ruci, ovo se ne računa</string>
+    <string name="live_saving">Čuvam vožnju</string>
+    <string name="finish">Završi</string>
+    <string name="coffee_left">kafe u šolji</string>
+
+    <!-- Ride -->
+    <string name="ride_holes">Preživljeno: %s</string>
+    <string name="ride_no_holes">Bez ijedne rupe!</string>
+    <string name="ride_strongest">Najjača %s g</string>
+    <string name="ride_no_grade">Prekratko ili presporo za ocenu puta</string>
+    <string name="ride_interrupted">Prekinuta vožnja</string>
+    <string name="ride_shake">Truckanje usput</string>
+    <string name="ride_points">Poeni</string>
+    <string name="points_new">Novi putevi</string>
+    <string name="points_km">Izmereni kilometri</string>
+    <string name="points_coffee">Sačuvana kafa</string>
+    <string name="points_hands">Telefon miruje</string>
+    <string name="ride_caught">Uhvaćeno u ovoj vožnji</string>
+    <string name="distance">Put</string>
+    <string name="moving">U pokretu</string>
+    <string name="average">Prosek</string>
+    <string name="fastest">Najbrže</string>
+    <string name="ascent">Uspon</string>
+    <string name="side_force">Najveća sila</string>
+    <string name="brakes">Nagla kočenja</string>
+    <string name="corners">Oštre krivine</string>
+    <string name="lean">Nagib L / D</string>
+    <string name="speed_bumps">Od toga izbočine</string>
+    <string name="unit_km">%s km</string>
+    <string name="unit_kmh">%s km/h</string>
+    <string name="unit_m">%s m</string>
+    <string name="unit_g">%s g</string>
+    <string name="unit_deg">%1$d° / %2$d°</string>
+    <string name="unit_hours">%1$d h %2$d min</string>
+    <string name="unit_minutes">%d min</string>
+    <string name="share_card">Podeli karticu</string>
+    <string name="more">Još</string>
+    <string name="export_gpx">Izvezi GPX</string>
+    <string name="export_csv">Izvezi CSV</string>
+    <string name="export_raw">Sačuvaj sirov snimak</string>
+    <string name="raw_saved">Sačuvano u Preuzimanja: %s</string>
+    <string name="raw_not_saved">Snimak nije sačuvan.</string>
+    <string name="remeasure">Izmeri ponovo iz snimka</string>
+    <string name="remeasured">Vožnja je ponovo izmerena.</string>
+    <string name="remeasure_failed">Snimak ne može da se pročita.</string>
+    <string name="ride_delete">Obriši vožnju</string>
+    <string name="ride_delete_ask">Vožnja, njene rupe i poeni nestaju zauvek.</string>
+    <string name="card_footer">Rupometar • izmereno telefonom</string>
+    <string name="card_coffee">ostalo kafe</string>
+
+    <!-- Grades, 0..100 -->
+    <string name="index_help">0 je staklo, 100 je Mesec. Ocena je relativna i važi za poređenje u ovoj aplikaciji, nije zvanično merenje puta.</string>
+    <string name="grade_glass">Kao staklo</string>
+    <string name="grade_fine">Pristojno</string>
+    <string name="grade_shaky">Truckavo</string>
+    <string name="grade_bad">Loše</string>
+    <string name="grade_moon">Kao na Mesecu</string>
+
+    <!-- Map -->
+    <string name="map_empty">Mapa je prazna dok je ne provozaš.</string>
+    <string name="map_community">Putevi od društva</string>
+    <string name="map_mine">Moja lokacija</string>
+    <string name="map_offline">Mapa se nije učitala. Proveri internet.</string>
+
+    <!-- Rupodex -->
+    <string name="dex_empty_title">Rupodex je prazan</string>
+    <string name="dex_empty_text">Svaka rupa preko koje pređeš upiše se ovde, sa imenom i jačinom. Nema potrebe da ih gađaš, naći će te same.</string>
+    <string name="dex_all">Sve</string>
+    <string name="dex_bumps">Ležeći policajci</string>
+    <string name="boss">Boss: %s</string>
+    <string name="boss_plain">Boss</string>
+    <string name="bump_name">Ležeći policajac</string>
+    <string name="hole_what">Šta je ovo zapravo?</string>
+    <string name="kind_hole">Rupa</string>
+    <string name="kind_bump">Izbočina</string>
+    <string name="hole_first">Prvi put</string>
+    <string name="hole_last">Poslednji put</string>
+    <string name="hole_strength">Jačina</string>
+    <string name="hole_hits">Udaraca</string>
+    <string name="hole_patched">Možda je zakrpljena</string>
+    <string name="hole_patched_text">Prošlo se ovuda %d puta zaredom bez udarca.</string>
+    <string name="hole_report">Prijavi rupu</string>
+    <string name="hole_report_subject">Oštećenje kolovoza: %s</string>
+    <string name="hole_report_text">Dobar dan,\n\nna lokaciji %1$s postoji udarna rupa na kolovozu.\n\nKoordinate: %2$s\nMapa: %3$s\nPrvi put izmerena: %4$s\nPoslednji put izmerena: %5$s\nBroj izmerenih udaraca: %6$d\nNajjači udarac: %7$s g\n\nPodaci su izmereni telefonom u vozilu (aplikacija Rupometar) i služe kao pokazatelj, ne kao zvanično merenje.\n\nMolim da se oštećenje pregleda i popravi.</string>
+    <string name="unknown_street">Ulica bez imena</string>
+    <string name="rarity_little">Rupica</string>
+    <string name="rarity_hole">Rupa</string>
+    <string name="rarity_big">Rupčaga</string>
+    <string name="rarity_abyss">Ambis</string>
+    <string name="rarity_crater">Krater</string>
+
+    <!-- Log -->
+    <string name="log_empty_title">Nema vožnji</string>
+    <string name="log_empty_text">Ovde se slažu sve tvoje vožnje, sa rutom, brzinom i ocenom puta.</string>
+    <string name="log_total">%1$s • %2$s km • %3$s</string>
+    <string name="routes">Relacije</string>
+    <string name="routes_text">Vožnje između ista dva mesta. Gore je put koji najmanje trucka.</string>
+    <string name="route_line">%1$s • prosečno %2$s • kafa %3$d%%</string>
+
+    <!-- Roads -->
+    <string name="roads_worst">Najgore</string>
+    <string name="roads_best">Najbolje</string>
+    <string name="roads_places">Mesta</string>
+    <string name="roads_empty_title">Još nema ulica</string>
+    <string name="roads_empty_text">Posle vožnje se ovde rangiraju ulice. Za imena ulica treba internet.</string>
+    <string name="roads_line">%1$s km • %2$s</string>
+    <string name="street_months">Po mesecima</string>
+    <string name="street_better">Bolje nego na početku: %1$d umesto %2$d</string>
+    <string name="street_worse">Gore nego na početku: %1$d umesto %2$d</string>
+    <string name="street_same">Isto kao na početku</string>
+    <string name="street_one_month">Poređenje počinje kad se ulica izmeri i u drugom mesecu.</string>
+    <string name="with_community">Sa mapama od društva</string>
+
+    <!-- Settings -->
+    <string name="set_ride">Vožnja</string>
+    <string name="set_autostop">Sama se završava</string>
+    <string name="set_autostop_text">Posle 10 minuta stajanja.</string>
+    <string name="set_raw">Čuvaj sirove snimke</string>
+    <string name="set_raw_text">Oko 5 MB na sat, poslednjih 30 vožnji. Iz njih vožnja može ponovo da se izmeri kad merenje postane bolje.</string>
+    <string name="set_battery">Štednja baterije</string>
+    <string name="set_battery_text">Neki telefoni (Xiaomi, Huawei, Samsung) gase merenje u pozadini. Stavi Rupometar na „Bez ograničenja“.</string>
+    <string name="set_community">Zajednička mapa</string>
+    <string name="set_community_text">Mape se razmenjuju kao fajl, bez servera. U fajl idu samo ocene puteva i rupe. Ne idu vremena, brzine ni vožnje, a izostavlja se sve na 300 m od svakog početka i kraja vožnje.</string>
+    <string name="set_nick">Ime na mapi</string>
+    <string name="set_share_map">Podeli moju mapu</string>
+    <string name="set_import_map">Učitaj mapu</string>
+    <string name="set_nothing_to_share">Još nema puteva koji mogu da se podele.</string>
+    <string name="imported">Učitana je mapa: %s</string>
+    <string name="import_failed">Ovo nije mapa iz Rupometra.</string>
+    <string name="import_label">Učitaj u Rupometar</string>
+    <string name="import_ask_title">Učitati ovu mapu?</string>
+    <string name="import_ask_text">Dodaje tuđe puteve i rupe na mapu. Tvoje vožnje se ne menjaju, a mapu možeš da obrišeš kad god hoćeš.</string>
+    <string name="import_yes">Učitaj</string>
+    <string name="set_privacy">Privatnost</string>
+    <string name="privacy_text">Vožnje, lokacije i snimci čuvaju se samo na ovom telefonu i ne ulaze u rezervnu kopiju na internetu.\n\nInternet se koristi samo za mapu: OpenFreeMap vidi koji deo mape se učitava, i na ekranu i kad se traže imena ulica.\n\nNešto izlazi iz telefona samo kad pritisneš Podeli, Izvezi ili Prijavi.</string>
+    <string name="privacy_title">Politika privatnosti</string>
+    <string name="privacy_questions">Pitanja</string>
+    <!-- Address for questions. Google Play wants one before the app goes to the store. Empty: not shown. -->
+    <string name="privacy_contact">branko@sparkcan.com</string>
+    <string name="set_delete_all">Obriši sve podatke</string>
+    <string name="set_delete_all_ask">Nestaju sve vožnje, rupe, snimci i poeni. Ovo ne može da se vrati.</string>
+    <string name="set_about">O aplikaciji</string>
+    <string name="about_text">Rupometar %s\nMapa: OpenFreeMap, © OpenMapTiles, podaci © OpenStreetMap saradnici\nSlova: Overpass, SIL Open Font License</string>
+
+    <string-array name="levels">
+        <item>Suvozač</item><item>Početnik</item><item>Izviđač</item><item>Lovac na nove ulice</item><item>Čuvar kafe</item><item>Poznavalac kaldrme</item>
+        <item>Kartograf</item><item>Majstor amortizera</item><item>Inspektor puteva</item><item>Šaptač asfaltu</item><item>Ministar rupa</item><item>Legenda asfalta</item>
+    </string-array>
+
+    <!-- Feminine, so that every first word fits every second one -->
+    <string-array name="hole_first_words">
+        <item>Podmukla</item><item>Stara</item><item>Gladna</item><item>Tiha</item><item>Besna</item><item>Duboka</item><item>Uporna</item><item>Večna</item><item>Zaboravljena</item><item>Opštinska</item>
+        <item>Lukava</item><item>Mračna</item><item>Vesela</item><item>Prgava</item><item>Drska</item><item>Carska</item><item>Nevidljiva</item><item>Nezasita</item><item>Čuvena</item><item>Tužna</item>
+        <item>Barska</item><item>Predizborna</item><item>Jutarnja</item><item>Privremena</item><item>Garantna</item>
+    </string-array>
+    <string-array name="hole_second_words">
+        <item>Aždaja</item><item>Rupetina</item><item>Zaseda</item><item>Klopka</item><item>Provalija</item><item>Udubina</item><item>Vrtača</item><item>Jama</item><item>Gumožderka</item><item>Felnolomka</item>
+        <item>Lepotica</item><item>Gospođa</item><item>Tetka</item><item>Ala</item><item>Kraljica</item><item>Strina</item><item>Bara</item><item>Krtica</item><item>Zver</item><item>Komšinica</item>
+        <item>Kasapnica</item><item>Kafopija</item><item>Džomba</item><item>Lokva</item><item>Uspomena</item>
+    </string-array>
+
+    <string name="m_new_road">Otkrij %d novih deonica</string>
+    <string name="m_kilometres">Izmeri %d kilometara</string>
+    <string name="m_full_cup">%d vožnje od 5 km sa bar 80%% kafe</string>
+    <string name="m_hands_off">%d vožnji bez diranja telefona</string>
+    <string name="m_calm">%d vožnje od 5 km bez naglog kočenja</string>
+    <string name="m_new_streets">Provozaj %d novih ulica</string>
+    <string name="m_remeasure">Izmeri ponovo %d deonica starijih od mesec dana</string>
+</resources>

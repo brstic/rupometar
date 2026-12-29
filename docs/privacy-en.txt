@@ -1,0 +1,22 @@
+Rupometar measures how much a vehicle shakes and remembers where. Everything it measures stays on your phone. There are no accounts, ads, analytics or servers of ours, so the author of the app sees none of your data.
+
+## What is recorded and when
+Only from the moment you press Kreni (Start) until the ride ends, also while the screen is off: precise location, speed, altitude and time, movement of the phone (accelerometer and gyroscope), air pressure if the phone has that sensor, and the moments when the phone is touched or unlocked, so that this time can be left out of the measurement. While it measures, Rupometar shows a notification. Location is not recorded outside a ride. Your position is shown on the map only when you ask for it.
+
+The vehicles you enter are stored too. If you link a vehicle with a Bluetooth device, the name and address of that device are stored, only so that the app can ask whether to measure when it connects.
+
+## What leaves the phone
+The map and street names are downloaded from OpenFreeMap (openfreemap.org). It sees your IP address and which part of the map is requested, so the approximate area that you look at or drove through. It does not receive the exact route, the measurements or the times of rides.
+
+Everything else leaves only when you send it, to the app or person that you choose:
+• Ride card: a picture with the result and the shape of the route, without 300 m at the start and at the end.
+• GPX and CSV: the whole route with times and speeds, from the start to the end of the ride.
+• Raw recording: the whole route and all sensors, as a file in Downloads.
+• My map: grades of road pieces and holes, the name you enter and a random map id. No times, speeds or rides, and nothing within 300 m of any start or end.
+• Hole report: the place of the hole, dates and strength of the hit.
+
+## How long it is kept
+Rides are kept until you delete them. Raw recordings are kept for the last 30 rides and can be turned off. The data does not go into an internet backup. When you move directly to your own new phone, it moves too.
+
+## How to delete it
+A single ride is deleted in its menu. "Obriši sve podatke" (Delete all data) in Settings deletes rides, holes, recordings, vehicles, friends' maps and stored parts of the map. Uninstalling the app deletes everything as well. What you have already sent to somebody cannot be taken back from here.

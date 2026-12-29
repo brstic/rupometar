@@ -1,0 +1,5 @@
+<!-- Beams behind the hole. Written by docs/ikona.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFB800" android:fillType="evenOdd" android:pathData="M0,0H108V108H0Z" />
+    <path android:fillColor="#FFD23F" android:fillType="evenOdd" android:pathData="M54,58L143.2,69.7L137.2,92.4ZM54,58L125.5,112.7L108.9,129.4ZM54,58L88.5,141.1L65.8,147.2ZM54,58L42.3,147.2L19.6,141.2ZM54,58L-0.7,129.5L-17.4,112.9ZM54,58L-29.1,92.5L-35.2,69.8ZM54,58L-35.2,46.3L-29.2,23.6ZM54,58L-17.5,3.3L-0.9,-13.4ZM54,58L19.5,-25.1L42.2,-31.2ZM54,58L65.7,-31.2L88.4,-25.2ZM54,58L108.7,-13.5L125.4,3.1ZM54,58L137.1,23.5L143.2,46.2Z" />
+</vector>

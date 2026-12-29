@@ -1,0 +1,8 @@
+<!-- The same somebody in one colour, for phones that paint their icons. Written by docs/ikona.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M54,46A29,19.5 0 1 1 54,85A29,19.5 0 1 1 54,46ZM54,51.5A22.5,14 0 1 0 54,79.5A22.5,14 0 1 0 54,51.5Z" />
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M39.6,62A5.4,5.4 0 1 1 50.4,62A5.4,5.4 0 1 1 39.6,62Z" />
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M57.6,62A5.4,5.4 0 1 1 68.4,62A5.4,5.4 0 1 1 57.6,62Z" />
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M38.5,68L41.6,76L44.7,68ZM44.7,68L47.8,74L50.9,68ZM50.9,68L54.0,76L57.1,68ZM57.1,68L60.2,74L63.3,68ZM63.3,68L66.4,76L69.5,68Z" />
+    <group android:pivotX="54" android:pivotY="50" android:rotation="7"><path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M42,24H66L63.6,43.5H44.4ZM67,28H69.4C73.6,28 76,30.8 75.6,34.2C75.2,37.8 71.8,40.2 68,40.2H65.6L66,36.6H68.2C70.2,36.6 71.6,35.4 71.8,33.9C72,32.5 71,31.6 69.2,31.6H66.6Z" /></group>
+</vector>
