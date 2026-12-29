@@ -100,8 +100,8 @@ fun RoadMap(data: MapData, modifier: Modifier = Modifier, jump: Jump? = null, st
 
     val view = remember {
         MapLibre.getInstance(context)
-        // A texture can be scrolled and animated together with the rest of the screen
-        object : MapView(context, MapLibreMapOptions.createFromAttributes(context).textureMode(true).camera(CameraPosition.Builder().target(LatLng(44.2, 20.8)).zoom(6.3).build())) {
+        // A texture can be scrolled and animated together with the rest of the screen. Until the map is drawn it is dark like the rest, by default it is almost white
+        object : MapView(context, MapLibreMapOptions.createFromAttributes(context).textureMode(true).foregroundLoadColor(Paint.ink.toArgb()).camera(CameraPosition.Builder().target(LatLng(44.2, 20.8)).zoom(6.3).build())) {
             // A still map leaves the finger to the page it lies in
             override fun dispatchTouchEvent(e: MotionEvent) = !still && super.dispatchTouchEvent(e)
         }.apply { onCreate(null) }
