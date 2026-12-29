@@ -4,10 +4,14 @@ import android.app.Application
 import android.content.Context
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeout
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -50,6 +54,9 @@ class RepoTest {
     private lateinit var prefs: Prefs
     private lateinit var repo: Repo
     private var online = true
+    /** The answer with the streets of the holes comes when this is done. */
+    private var holeNames = CompletableDeferred(Unit)
+    private val background = SupervisorJob()
     private val raw = File(context.cacheDir, "raw-test")
     private val a = LatLon(44.80, 20.45)
     private val day = 86_400_000L
@@ -57,17 +64,20 @@ class RepoTest {
     private val now = 1_798_628_400_000L - 0L
 
     private val namer = object : StreetNamer() {
-        override suspend fun names(points: List<Pair<LatLon, Double>>) = if (!online) null else points.map { (p, _) -> (if (Geo.distance(a, p) < 1500) "Prva" else "Druga") to "Beograd" }
+        override suspend fun names(points: List<Pair<LatLon, Double>>) = if (!online) null else points.also { if (it.size < 10) holeNames.await() }.map { (p, _) -> (if (Geo.distance(a, p) < 1500) "Prva" else "Druga") to "Beograd" }
     }
 
     @Before fun open() = runBlocking {
         db = Room.inMemoryDatabaseBuilder(context, Db::class.java).build()
         prefs = Prefs(context)
-        repo = Repo(db, prefs, raw, namer, CoroutineScope(Dispatchers.Unconfined), ZoneId.of("Europe/Belgrade"))
+        repo = Repo(db, prefs, raw, namer, CoroutineScope(Dispatchers.Unconfined + background), ZoneId.of("Europe/Belgrade"))
         repo.addVehicle("Punto", VehicleType.CAR); Unit
     }
 
-    @After fun close() { db.close(); raw.deleteRecursively() }
+    /** Until the streets are named and the missions checked. */
+    private suspend fun settle() { while (true) (background.children.firstOrNull() ?: return).join() }
+
+    @After fun close() { background.cancel(); db.close(); raw.deleteRecursively() }
 
     private suspend fun ride(startMs: Long, m: Double = 3000.0, bearing: Double = 90.0, holes: List<Double> = listOf(800.0, 2000.0), seed: Long = 1, keepRaw: Boolean = false, finish: Boolean = true, from: LatLon = a, roughness: Double = 100.0): Long {
         val v = repo.dao.vehicle(prefs.now.vehicle)!!
@@ -85,6 +95,7 @@ class RepoTest {
         val stats = if (finish) engine.finish() else engine.stats
         repo.save(id, buffer.take(), stats, startMs + 300_000)
         if (finish) assertTrue(repo.finishRide(id))
+        if (holeNames.isCompleted) settle()
         return id
     }
 
@@ -135,6 +146,13 @@ class RepoTest {
         repo.deleteRide(first)
         val holes = repo.dao.holes().first()
         assertEquals(2, holes.size); assertTrue(holes.all { it.lat > a.lat + 0.005 && it.street != null }); assertEquals(0, repo.dao.track(first).size)
+    }
+
+    @Test fun `holes get their street also when a ride is deleted while the map is asked`() = runBlocking {
+        val first = ride(now - day); holeNames = CompletableDeferred(); ride(now, bearing = 0.0)
+        withTimeout(10_000) { while (repo.dao.unnamedCount() > 0) delay(5) }
+        repo.deleteRide(first); holeNames.complete(Unit); settle()
+        assertEquals(listOf("Prva", "Druga"), repo.dao.holeList().sortedBy { it.lat }.map { it.street })
     }
 
     @Test fun `what somebody said about a hole stays`() = runBlocking {

@@ -173,8 +173,10 @@ class Repo(private val db: Db, private val prefs: Prefs, private val rawDir: Fil
 
     private suspend fun drop(ride: Ride) { ride.raw?.let { rawFile(it).delete() }; dao.deleteRide(ride.id) }
 
-    suspend fun deleteRide(id: Long) = lock.withLock {
-        db.withTransaction { dao.ride(id)?.let { drop(it) }; rebuildHoles() }
+    suspend fun deleteRide(id: Long) {
+        lock.withLock { db.withTransaction { dao.ride(id)?.let { drop(it) }; rebuildHoles() } }
+        // Names that were on their way were meant for the holes that are gone now
+        nameStreets()
     }
 
     /** After a ride is deleted or measured again, the Rupodex is made from the start, so nothing of the old ride stays in it. */
