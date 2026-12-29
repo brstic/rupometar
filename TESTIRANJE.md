@@ -5,7 +5,7 @@
 <p align="center">Rupometar se testira na Google Play-u. Prijavi se, instaliraj i odvozi svoju prvu kafu.</p>
 
 > [!IMPORTANT]
-> **Test još nije otvoren**, čeka se Google-ov pregled. Prijavi se već sada, a link stiže na mejl čim test krene.
+> **Test još nije otvoren.** Prijavi se već sada, a javljamo ti mejlom čim krene.
 
 ## 1. Prijavi se
 

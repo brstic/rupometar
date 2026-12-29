@@ -21,7 +21,7 @@ Rupometar ("pothole meter") is an Android game that measures how bad the roads a
 
 ## Try it first
 
-A closed test on Google Play is about to open (it is waiting for Google's review). To join you need Android 10 or newer and a Google account from Serbia, Bosnia and Herzegovina, Croatia, Slovenia or North Macedonia.
+A closed test on Google Play is about to open. To join you need Android 10 or newer and a Google account from Serbia, Bosnia and Herzegovina, Croatia, Slovenia or North Macedonia.
 
 1. **Sign up:** [send an email to branko@sparkcan.com](mailto:branko@sparkcan.com?subject=Rupometar%20test) with the address of the Google account you use in the Play Store. Do not post it here, issues are public.
 2. **Install:** when you hear that you are on the list, open the [test link](https://play.google.com/apps/testing/rs.rupometar.app) with the same account, become a tester and install from Google Play. If you have the app from an APK file, remove it first. That deletes its rides.

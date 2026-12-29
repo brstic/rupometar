@@ -11,19 +11,16 @@ body:
     attributes:
       label: Vozilo
       options: [Auto, Motor, Bicikl, Trotinet, Autobus]
-    validations: { required: true }
   - type: dropdown
     id: brzina
     attributes:
       label: Koliko brzo se uglavnom vozilo?
       options: [Do 30 km/h, 30 do 60 km/h, 60 do 90 km/h, Preko 90 km/h]
-    validations: { required: true }
   - type: dropdown
     id: put
     attributes:
       label: Kakav je put po tvom osećaju?
       options: [Kao staklo, Pristojan, Truckav, Loš, Kao na Mesecu]
-    validations: { required: true }
   - type: input
     id: ocena
     attributes:
