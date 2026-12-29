@@ -5,6 +5,8 @@ Aplikacija je napravljena u Play Console-u (nalog DMSoft Apps). Politika privatn
 
 Nalog je lični i nov, pa Google traži zatvoren test sa najmanje 12 testera prijavljenih 14 dana bez prekida, pa tek onda javnu objavu.
 
+**Uzrast:** kategorija „All Other App Types“. Sadržaj sa interneta: da (mapa), sve ostalo: ne. Rezultat: PEGI 3. Ikonica i naslovna slika su prijavljene kao AI.
+
 Fajl za slanje: `./gradlew :app:bundleRelease` → `app/build/outputs/bundle/release/app-release.aab`
 
 ## Tekst u prodavnici
@@ -51,7 +53,7 @@ Google-ova stranica ne pominje izričito zahteve za delove mape. Ovo je opreznij
 
 **Šta se kvari ako se prekine ili odloži:** The ride is lost from that point on: the road is not graded and the log has a gap. Android gives no motion sensor events to a background app without a foreground service.
 
-**Primer iz liste:** praćenje vožnje (navigation or ride tracking).
+**Izabrano u konzoli:** Background location updates → Other, sa linkom na snimak: https://brstic.github.io/rupometar/play/servis.mp4
 
 **Snimak:** `docs/play/servis.mp4`. Pokazuje otvaranje aplikacije, dodir na Kreni, objašnjenje i dozvolu za lokaciju, ekran vožnje, gašenje ekrana, notifikaciju tokom vožnje, Završi i rezultat.
 
