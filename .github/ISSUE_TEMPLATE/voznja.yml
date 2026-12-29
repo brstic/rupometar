@@ -1,0 +1,47 @@
+name: Utisak posle vožnje
+description: Šta je Rupometar pogodio, propustio ili izmislio
+title: "Vožnja: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Hvala što testiraš! **Ova prijava je javna.** Ne piši adrese i ne kači snimak `.rupo`, GPX ni sliku mape, jer mogu da pokažu gde živiš.
+  - type: dropdown
+    id: vozilo
+    attributes:
+      label: Vozilo
+      options: [Auto, Motor, Bicikl, Trotinet, Autobus]
+    validations: { required: true }
+  - type: dropdown
+    id: brzina
+    attributes:
+      label: Koliko brzo se uglavnom vozilo?
+      options: [Do 30 km/h, 30 do 60 km/h, 60 do 90 km/h, Preko 90 km/h]
+    validations: { required: true }
+  - type: dropdown
+    id: put
+    attributes:
+      label: Kakav je put po tvom osećaju?
+      options: [Kao staklo, Pristojan, Truckav, Loš, Kao na Mesecu]
+    validations: { required: true }
+  - type: input
+    id: ocena
+    attributes:
+      label: Koju ocenu je dao Rupometar?
+      placeholder: "npr. 63, Loše"
+  - type: textarea
+    id: razlika
+    attributes:
+      label: Šta je propustio ili izmislio?
+      placeholder: "npr. tri velike rupe nije osetio, a izbočinu je upisao kao rupu"
+    validations: { required: true }
+  - type: input
+    id: telefon
+    attributes:
+      label: Telefon, verzija Androida i gde je stajao
+      placeholder: "npr. Moto G60, Android 12, u držaču"
+  - type: textarea
+    id: ostalo
+    attributes:
+      label: Još nešto?
+      description: Prekid merenja, baterija, nejasan ekran, ideja

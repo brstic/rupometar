@@ -10,7 +10,7 @@
   <a href="https://brstic.github.io/rupometar/privatnost.html"><img src="https://img.shields.io/badge/podaci-ostaju%20na%20telefonu-4D94FF" alt="Podaci ostaju na telefonu"></a>
 </p>
 
-<p align="center"><a href="README.en.md">English</a> · <a href="https://brstic.github.io/rupometar/privatnost.html">Politika privatnosti</a></p>
+<p align="center"><a href="TESTIRANJE.md"><b>Postani tester</b></a> · <a href="README.en.md">English</a> · <a href="https://brstic.github.io/rupometar/privatnost.html">Politika privatnosti</a></p>
 
 Rupometar je Android igra koja meri koliko su nam loši putevi. Pritisneš **Kreni**, skloniš telefon i voziš. On u pozadini oseća svaku rupu i čuva šolju kafe na tvojoj tabli. Kad stigneš, vidiš koliko je ostalo.
 
@@ -30,6 +30,16 @@ Rupometar je Android igra koja meri koliko su nam loši putevi. Pritisneš **Kre
 </table>
 
 <sub>Vožnje na slikama su simulirane, a ocene i imena ulica izmišljeni.</sub>
+
+## Probaj pre svih
+
+Rupometar uskoro kreće u zatvoren test na Google Play-u i traže se testeri sa Androidom 10 ili novijim:
+
+1. **Prijavi se** mejlom sa adresom svog Google naloga.
+2. **Instaliraj** sa Play-a, preko linka koji dobiješ.
+3. **Vozi i javi** šta je pogodio, a šta promašio.
+
+**[Sva uputstva za testere →](TESTIRANJE.md)**
 
 ## Šta ume
 
@@ -112,7 +122,7 @@ Slike prave skripte u [`docs`](docs): `ikona.py`, `slike.py` i `crtez.py`. Polit
 
 ## Pomozi
 
-Najviše znači vožnja: reci u [Issues](https://github.com/brstic/rupometar/issues) koje je vozilo, kojom brzinom se vozilo i šta je Rupometar propustio ili izmislio. Kod je takođe dobrodošao.
+Najviše znači vožnja: [postani tester](TESTIRANJE.md), pa u [kratkom formularu](https://github.com/brstic/rupometar/issues/new?template=voznja.yml) reci šta je Rupometar propustio ili izmislio. Kod je takođe dobrodošao.
 
 ## Zahvalnice
 
